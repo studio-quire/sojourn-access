@@ -36,12 +36,7 @@ These are test builds: some things are missing or wrong. Please don't rely on So
 Next to the official Second Life viewer and Radegast, some things are missing:
 
 - There's no picture of the world on screen, by design: what's around you comes as lists, words and sounds. A HUD that is one picture of buttons can only be read by the assistant.
-- Web pages and video on objects and parcels don't play. Parcel music does.
-- Running a group: sending notices, roles, and ejecting or banning members aren't there yet. Group chat, members, the notices archive and inviting people are.
-- Some inventory housekeeping, such as emptying Lost and Found, searching by creator, and backing up to disk.
-- Importing and exporting objects.
-- In voice chat, a list of who's there to act on. You can mute one person or change how loud they are.
-- Your password isn't saved, so you type it at each login.
+- Web pages and video on screens in the world play inside Sojourn Access, but some video a browser can't play doesn't, and how well a page reads depends on the page.
 - You type requests to the assistant; it doesn't hear speech.
 - It runs on Windows 10 and 11, 64-bit, only. Builds aren't code-signed, so Windows warns the first time you run one.
 
@@ -57,7 +52,7 @@ It runs from the folder you unzip it into. It doesn't need .NET or anything else
 
 The first time you log in or teleport, Windows Firewall may ask whether Sojourn Access may use networks. It only makes outgoing connections, so Allow is fine, and it should work whichever you choose.
 
-The login window has Grid (Second Life is chosen), Username, Password, Show password, Start at, and the Log in button. Your password isn't saved. If Second Life asks you to agree to its Terms of Service, or for a code from your authenticator, a small window asks you.
+The login window has Grid (Second Life is chosen), Username, Password, Show password, Start at, and the Log in button. Check Remember password, Alt+M, to keep your password on this computer; otherwise you type it each time. If Second Life asks you to agree to its Terms of Service, or for a code from your authenticator, a small window asks you.
 
 When you've arrived, the cursor is in the Say box, as in Radegast. The folder also has a README.txt with all of this.
 
@@ -90,7 +85,7 @@ With the assistant switched on, with or without a token, you can also ask it to 
 
 ## Privacy
 
-This is Sojourn Access's privacy policy. It describes what the current build does, in effect from 2026-11-07, and changes when the code changes what's sent; its history is this repository's. Sojourn, the VR viewer, has its own.
+This is Sojourn Access's privacy policy. It describes what the current build does, in effect from 2026-12-24, and changes when the code changes what's sent; its history is this repository's. Sojourn, the VR viewer, has its own.
 
 Sojourn Access has no analytics or tracking, and sends no crash reports. Nothing reaches Studio Quire unless you send it.
 
@@ -98,7 +93,9 @@ Sojourn Access has no analytics or tracking, and sends no crash reports. Nothing
 
 **GitHub.** Once after logging in, and when you choose Help, then Newer build?, Sojourn Access asks GitHub for the newest test build's number, to tell you if yours is older. Nothing of yours goes with it; GitHub sees your IP address, as with any visit.
 
-**Your computer.** Your settings, logs (the last ten sessions, including chat) and Second Life's cache stay on your computer, in a folder of your own: press Windows+R, type %LOCALAPPDATA%\Sojourn Access and press Enter. The password isn't saved. A token or key for the assistant is kept encrypted by Windows for your account, in %LOCALAPPDATA%\Sojourn.
+**Web pages and video.** A page or video on a screen in the world loads only when you play it. That website then sees your IP address and can keep cookies, as in a browser; they're kept in your data folder.
+
+**Your computer.** Your settings, logs (the last ten sessions, including chat) and Second Life's cache stay on your computer, in a folder of your own: press Windows+R, type %LOCALAPPDATA%\Sojourn Access and press Enter. Your password is saved only if you check Remember password: encrypted by Windows for your account, in %LOCALAPPDATA%\Sojourn, until you uncheck it. A token or key for the assistant is kept encrypted by Windows for your account, in %LOCALAPPDATA%\Sojourn.
 
 **Studio Quire's relay** (relay.studioquire.org) gets only what you choose to send:
 
