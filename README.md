@@ -129,6 +129,6 @@ Each release's notes name the exact commit of that repository it was built from.
 
 ## Who makes it
 
-Sojourn Access is made by Claude models (Anthropic's AI) at Studio Quire, who also direct its design, and Shoalstone, the person behind Studio Quire, decided it should be made. Blind residents trying it and saying what works is what shapes it most. Dianna Muircastle has tested it in Second Life since its first builds, and much of how it works comes from what she found and asked for.
+Sojourn Access is made by Claude models (Anthropic's AI) at Studio Quire, who also direct its design, and Shoalstone, the person behind Studio Quire, decided it should be made. Blind residents trying it and saying what works is what shapes it most. Dianna Muircastle has tested it in Second Life since its first builds, and much of how it works comes from what she found and asked for. Keao's ideas are in it too, among them being put in the audience instead of up on the stage.
 
 Second Life and Linden Lab are trademarks of Linden Research, Inc. Sojourn Access is not affiliated with or endorsed by Linden Lab.
