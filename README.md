@@ -48,13 +48,26 @@ Sojourn Access has no content of its own beyond General. What it reads out and d
 
 To skip Windows' warning: before unzipping, press Alt+Enter on the zip, check Unblock near the bottom of the General tab, press Enter, then unzip.
 
-It runs from the folder you unzip it into. It doesn't need .NET or anything else installed, and it never updates itself. Older builds are on the Releases page: https://github.com/studio-quire/sojourn-access/releases
+It runs from the folder you unzip it into. It doesn't need .NET or anything else installed. Older builds are on the Releases page: https://github.com/studio-quire/sojourn-access/releases
 
 The first time you log in or teleport, Windows Firewall may ask whether Sojourn Access may use networks. It only makes outgoing connections, so Allow is fine, and it should work whichever you choose.
 
 The login window has Grid (Second Life is chosen), Username, Password, Show password, Start at, and the Log in button. Check Remember password, Alt+M, to keep your password on this computer; otherwise you type it each time. If Second Life asks you to agree to its Terms of Service, or for a code from your authenticator, a small window asks you.
 
 When you've arrived, the cursor is in the Say box, as in Radegast. The folder also has a README.txt with all of this.
+
+## Newer builds
+
+You only need to download and unzip once. After you log in, Sojourn Access tells you when a newer build is out. Press Control+Shift+U and it gets it while you carry on: usually 10 to 20 megabytes, since only what changed is downloaded. You hear how far it is. When it's ready, it logs you out, starts the new build and logs you back in where you were. If you're in the middle of something, such as typing or a call, it waits and tells you; press Control+Shift+U when you're ready.
+
+Keep the folder you unzipped, and go on opening SojournAccess.exe in it. Its name keeps the old number, but it always starts the newest build you have.
+
+- Control+Shift+U while it's downloading: how far it is. Type //update stop in the Say box to stop it.
+- If a new build doesn't start, the one before it starts instead and tells you.
+- Windows Firewall may ask its question again after your first two updates. As before, either answer is fine.
+- If you don't like a new build: Help, then Go back. The login window has a button for it too.
+
+Nothing is downloaded or installed until you press the key. Builds up to 0.1.0.1820 can't do this: from one of those, download the newest by hand once.
 
 ## The first keys
 
@@ -91,7 +104,7 @@ Sojourn Access has no analytics or tracking, and sends no crash reports. Nothing
 
 **Second Life.** It connects where any Second Life viewer does: to Linden Lab's servers (your login, the regions you visit, their assets, search, the map and voice chat), and, if a parcel plays music and music is on, to that music stream's server, which sees your IP address as it would with any viewer. Your username and password go only to Linden Lab. Like every viewer, it sends the region the viewer statistics Linden Lab asks for: how long it has run, its memory, the regions visited, how many avatars are around, and your computer's operating system, processor and memory; not your network card's address or your disk's serial number, which the official viewer also sends.
 
-**GitHub.** Once after logging in, and when you choose Help, then Newer build?, Sojourn Access asks GitHub for the newest test build's number, to tell you if yours is older. Nothing of yours goes with it; GitHub sees your IP address, as with any visit.
+**GitHub.** Once after logging in, and when you choose Help, then Newer build?, Sojourn Access asks GitHub for the newest test build's number, to tell you if yours is older. If you then press Control+Shift+U to get it, it's downloaded from GitHub. Nothing of yours goes with either; GitHub sees your IP address, as with any visit.
 
 **Web pages and video.** A page or video on a screen in the world loads only when you play it. That website then sees your IP address and can keep cookies, as in a browser; they're kept in your data folder.
 
@@ -119,7 +132,7 @@ What's sent: your request, what it looks up to answer it (the names of people an
 
 ## Removing it
 
-Quit it, delete its folder, and delete the Sojourn Access folder in your AppData Local folder. If you put in a token or key for the assistant, delete the Sojourn folder there too. That's everything.
+Quit it, delete its folder, and delete the Sojourn Access folder in your AppData Local folder, which also holds any newer builds it got. If you put in a token or key for the assistant, delete the Sojourn folder there too. That's everything.
 
 ## Source code and licence
 
