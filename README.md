@@ -10,9 +10,21 @@ Second Life with a screen reader and the keyboard, on Windows. Early test builds
 2. Unzip it, open the folder and press Enter on SojournAccess.exe. Nothing is installed.
 3. If Windows says "Windows protected your PC": More info, then Run anyway. NVDA may read that button as just "R".
 
-Then log in with your Second Life account. F1 shows the keys.
+Then log in with your Second Life account. F1 shows the keys. If you don't have an account yet, see New to Second Life, below.
 
 This software is not provided or supported by Linden Lab, the makers of Second Life.
+
+## New to Second Life
+
+You need an account, which is free, and you make it on Second Life's own website: https://join.secondlife.com. Until somebody has logged in, Sojourn Access's login window has a button that opens it too, Alt+C.
+
+- A question about cookies may come up. Its buttons are after everything else on the page.
+- Sometimes the page opens with a picture of an avatar, the body other people will see, and buttons for its hair, eyes and clothes. You can skip all of that: find the Continue button and press it. The website says you can change your avatar later.
+- Then there's a form: username, password, email, date of birth, a security question and its answer, and two checkboxes. The second one is to agree to the terms, and you have to check it. Other people will see your username. The date of birth is three boxes, for the month, the day and the year, and only the first may be read with its name.
+- If something you typed isn't accepted, the page doesn't tell your screen reader. It puts a line of text just below that box, once you've left it. So before you press Create account, read down through the form with the arrow keys and listen for one. The password has to be 6 to 16 characters.
+- There's also a check that you aren't a robot. If you can't get past it, someone who sees can do that part for you.
+
+Then open Sojourn Access and log in with that username and password.
 
 ## What it is
 
@@ -132,7 +144,7 @@ What's sent: your request, what it looks up to answer it (the names of people an
 
 ## Removing it
 
-Quit it, delete its folder, and delete the Sojourn Access folder in your AppData Local folder, which also holds any newer builds it got. If you put in a token or key for the assistant, delete the Sojourn folder there too. That's everything.
+Quit it, delete its folder, and delete the Sojourn Access folder in your AppData Local folder, which also holds any newer builds it got. If you saved your password, or put in a token or key for the assistant, delete the Sojourn folder there too. That's everything.
 
 ## Source code and licence
 
