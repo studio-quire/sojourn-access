@@ -76,7 +76,7 @@ Keep the folder you unzipped, and go on opening SojournAccess.exe in it. Its nam
 
 - Control+Shift+U while it's downloading: how far it is. Type //update stop in the Say box to stop it.
 - If a new build doesn't start, the one before it starts instead and tells you.
-- Windows Firewall may ask its question again after your first two updates. As before, either answer is fine.
+- Windows Firewall may ask its question again after your first three updates. As before, either answer is fine.
 - If you don't like a new build: Help, then Go back. The login window has a button for it too.
 
 Nothing is downloaded or installed until you press the key. Builds up to 0.1.0.1820 can't do this: from one of those, download the newest by hand once.
