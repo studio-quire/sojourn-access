@@ -93,6 +93,7 @@ Nothing is downloaded or installed until you press the key. Builds up to 0.1.0.1
 - F3: walk mode. Escape leaves it.
 - F4, held: talk in voice chat.
 - F6: mute what's read out, and again to turn it back on.
+- F7: the parcel's music off, and again to turn it back on.
 - Control+R: repeat the last thing read out.
 - Alt+F4: log out and quit.
 
